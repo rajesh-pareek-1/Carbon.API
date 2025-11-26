@@ -1,4 +1,4 @@
-namespace Carbon.API.Models;
+namespace Carbon.API.Domain.Entities;
 
 public class CarbonFootPrint
 {

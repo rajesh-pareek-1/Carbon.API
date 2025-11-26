@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using Carbon.API.Models;
+using Carbon.API.Domain.Entities;
 
 namespace Carbon.API.Data;
 
